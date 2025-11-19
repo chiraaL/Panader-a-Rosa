@@ -1,0 +1,28 @@
+ul, ol {
+    list-style: none;
+}
+
+.nav {
+    display: flex;
+    gap: 10px;
+    padding: 0;
+    margin: 0;
+    align-items: center;
+}
+
+.nav li a {
+    margin-right: 20px;
+    border-radius: 15px;
+    background-color: #BD8359;
+    color: #fff;
+    width: 65px;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    text-align: center;
+}
+
+.nav li a:hover {
+    background-color: #8c6041;
+}
+
